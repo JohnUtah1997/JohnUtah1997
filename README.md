@@ -48,7 +48,5 @@
 ---
 
 <div align="center">
-  <img src="./assets/logo_secondary.jpg" alt="JUT" width="64" />
-  <br />
-  <sub><code>ID // JOHNUTAH1997 · BUILT WITH PRECISION &amp; EDGE</code></sub>
+  <img src="./assets/footer_banner.png" alt="JohnUtah1997 — Built with Precision & Edge" width="100%" />
 </div>
