@@ -47,15 +47,6 @@
 
 ---
 
-### `// TELEMETRY`
-
-<div align="center">
-  <img height="175" src="https://github-readme-stats.vercel.app/api?username=JohnUtah1997&show_icons=true&theme=tokyonight&bg_color=0B0E16&title_color=00E5CC&icon_color=E61637&text_color=C8D3E6&border_color=1E2A45&hide_border=false" alt="JohnUtah1997 GitHub Stats" />
-  <img height="175" src="https://github-readme-stats.vercel.app/api/top-langs/?username=JohnUtah1997&layout=compact&theme=tokyonight&bg_color=0B0E16&title_color=00E5CC&text_color=C8D3E6&border_color=1E2A45&hide_border=false" alt="Top Languages" />
-</div>
-
----
-
 <div align="center">
   <img src="./assets/logo_secondary.jpg" alt="JUT" width="64" />
   <br />
